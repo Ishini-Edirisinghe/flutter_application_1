@@ -23,12 +23,13 @@ class ProfileCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF3B8271), 
+      backgroundColor: const Color(0xFF3B8271), // teal green background
       body: SafeArea(
         child: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
+              
               CircleAvatar(
                 radius: 55,
                 backgroundImage: const NetworkImage(
@@ -38,6 +39,7 @@ class ProfileCard extends StatelessWidget {
               ),
 
               const SizedBox(height: 16),
+
               Text(
                 'Lucy Hazel',
                 style: GoogleFonts.lora(
@@ -46,15 +48,72 @@ class ProfileCard extends StatelessWidget {
                   fontWeight: FontWeight.bold,
                 ),
               ),
+
               Text(
-                  'Flutter Developer',
-                  style: GoogleFonts.lora(
-                    fontSize: 16,
-                    color: Colors.white70,
-                    letterSpacing: 1,
-                  ),
+                'Flutter Developer',
+                style: GoogleFonts.lora(
+                  fontSize: 16,
+                  color: Colors.white70,
+                  letterSpacing: 1,
                 ),
-              ],
+              ),
+
+              const SizedBox(height: 20),
+
+              SizedBox(
+                width: 140,
+                child: Divider(
+                  color: Colors.teal.shade100,
+                  thickness: 1,
+                ),
+              ),
+
+              const SizedBox(height: 20),
+
+              Container(
+                margin: const EdgeInsets.symmetric(horizontal: 30, vertical: 6),
+                padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 20),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: Row(
+                  children: [
+                    const Icon(Icons.phone, color: Colors.teal),
+                    const SizedBox(width: 10),
+                    Text(
+                      '+94 908 890 90',
+                      style: GoogleFonts.lora(
+                        fontSize: 16,
+                        color: Colors.teal.shade900,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+
+              Container(
+                margin: const EdgeInsets.symmetric(horizontal: 30, vertical: 6),
+                padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 20),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: Row(
+                  children: [
+                    const Icon(Icons.email, color: Colors.teal),
+                    const SizedBox(width: 10),
+                    Text(
+                      'lucy@gmail.com',
+                      style: GoogleFonts.lora(
+                        fontSize: 16,
+                        color: Colors.teal.shade900,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
         ),
       ),
